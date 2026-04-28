@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "pianocontrols",
+  "version": "${version}",
+  "name": "Piano Controls",
+  "description": "Control player movement in Minecraft by playing a piano into your microphone.",
+  "authors": [
+    "Codex"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.pianocontrols.PianoControlsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.10",
+    "fabric-api": "*"
+  }
+}
